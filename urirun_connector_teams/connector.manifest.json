@@ -1,0 +1,45 @@
+{
+  "id": "teams",
+  "name": "Microsoft Teams Webhook",
+  "status": "stable",
+  "category": "Communication",
+  "summary": "Send contract-authorized Teams messages through teams:// URI processes.",
+  "description": "A secret-safe Teams Workflow/Incoming Webhook adapter. TEAMS_WEBHOOK_URL is read only from the node environment.",
+  "useCases": [
+    "Operational notifications",
+    "Human escalation",
+    "Ticket and workflow status messages"
+  ],
+  "requires": [
+    "python>=3.10",
+    "TEAMS_WEBHOOK_URL"
+  ],
+  "install": {
+    "mode": "pip",
+    "pipSpec": "git+https://github.com/urirun-connectors/urirun-connector-teams.git"
+  },
+  "provenance": "official",
+  "publisher": {
+    "name": "urirun-connectors",
+    "url": "https://github.com/urirun-connectors"
+  },
+  "docsUrl": "https://github.com/urirun-connectors/urirun-connector-teams",
+  "language": "python",
+  "keywords": [
+    "teams",
+    "microsoft-teams",
+    "webhook",
+    "communication",
+    "urirun"
+  ],
+  "routes": [
+    "teams://host/doctor/query/report",
+    "teams://host/message/command/send"
+  ],
+  "uriSchemes": [
+    "teams"
+  ],
+  "adapterKinds": [
+    "local-function"
+  ]
+}

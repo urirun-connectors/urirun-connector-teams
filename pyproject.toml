@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urirun-connector-teams"
+version = "0.1.0"
+description = "Secret-safe Microsoft Teams webhook connector for urirun"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "if-uri" }]
+dependencies = [
+  "urirun>=0.4.14",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+urirun-connector-teams = "urirun_connector_teams.core:main"
+
+[project.entry-points."urirun.bindings"]
+teams = "urirun_connector_teams.core:bindings"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["urirun_connector_teams*"]
+
+[tool.setuptools.package-data]
+urirun_connector_teams = ["connector.manifest.json"]
