@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:dd04efaea433a6b98c9b85746e97bf82e1e35002c7e7655d89657df167b83da0",
+  "entryCount": 2,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:d6831e21368e4d146b9d8ebc4c6a229a55a5ee6e43e3a083d635faf5b048f110",
+      "format": "toon@1",
+      "path": "urirun_connector_teams/generated/teams-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "TEAMS_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:f0d5e1d0604262de1f35df8e88a41bbb568fe24bf85bf6e15be09327b556e515",
+  "source": "urirun_connector_teams/connector.registry.policy",
+  "specSha256": "sha256:598ef28060358bc5b8dab90a32a5a2638129c872f5f70c4b0cd5ff8397ba8086",
+  "target": "urirun_connector_teams/generated/teams-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
