@@ -1,0 +1,38 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:6b18515a56f8dc24d9200f18b4adc2470b3ea32eae42bdb9c19555532b646589",
+      "effects": [
+        "read"
+      ],
+      "id": "teams://host/doctor/query/report",
+      "scheme": "teams",
+      "source_id": "TEAMS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_teams/connector.manifest.json",
+      "uri": "teams://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:6b18515a56f8dc24d9200f18b4adc2470b3ea32eae42bdb9c19555532b646589",
+      "effects": [
+        "write"
+      ],
+      "id": "teams://host/message/command/send",
+      "scheme": "teams",
+      "source_id": "TEAMS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_teams/connector.manifest.json",
+      "uri": "teams://host/message/command/send"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "TEAMS_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_teams/connector.registry.policy",
+  "spec_sha256": "sha256:598ef28060358bc5b8dab90a32a5a2638129c872f5f70c4b0cd5ff8397ba8086",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

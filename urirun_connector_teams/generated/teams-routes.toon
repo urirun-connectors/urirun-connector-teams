@@ -1,0 +1,4 @@
+# wellmanifest.registry/toon@1 projection=TEAMS_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[2]{id,uri,source_kind,effects}:
+  teams://host/doctor/query/report,teams://host/doctor/query/report,connector,read
+  teams://host/message/command/send,teams://host/message/command/send,connector,write
